@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "CourtQueue",
+    "slug": "courtqueue",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.courtqueue"
+    },
+    "android": {
+      "package": "com.example.courtqueue",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B6E69",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B6E69",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 140
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0B6E69",
+          "defaultChannel": "your-turn"
+        }
+      ]
+    ],
+    "scheme": "courtqueue",
+    "backgroundColor": "#0B6E69",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
